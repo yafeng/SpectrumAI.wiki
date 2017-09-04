@@ -1,4 +1,5 @@
 Welcome to the SpectrumAI wiki!
+
 SpectrumAI is an R package to automatically inspect MS2 spectra of single-subsititution peptide identifications and make spectrum mirror images.
 
 SpectrumAI.R is the script to curate PSMs of single-substitution peptides.
@@ -7,8 +8,10 @@ plot_mirror_image.R is the script to draw MS2 spectrum mirror image of synthetic
 
 plot_annotated_spectrum.R is the script to draw annotated spectra of any PSM. (matched b,y ions to theorectial spectrum will be highlighted)
 
-Prerequisite R library requires R libraries "mzR" and "MSnbase". Install them from Bioconductor source("https://bioconductor.org/biocLite.R") 
+Prerequisite R library requires R libraries "mzR" and "MSnbase". Install them from Bioconductor source("https://bioconductor.org/biocLite.R")
+ 
 biocLite("mzR") 
+
 biocLite("MSnbase")
 
 How does SpectrumAI works?
